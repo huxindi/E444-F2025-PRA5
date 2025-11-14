@@ -69,16 +69,17 @@ DEMO_HTML = """
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
+    <meta charset="UTF-8"˝>
     <title>Fake News Detector Demo</title>
 </head>
 <body>
     <h1>Fake News Detector Demo</h1>
 
-    <form method="post" action="/demo">
-        <p>Enter a piece of news text:</p>
-        <textarea name="input_text" rows="10" cols="80"
-                  placeholder="Paste your news text here...">{{ text or '' }}</textarea>
+    <form method="post" action="/predict-form">
+    <p>Enter a piece of news text:</p>
+    <textarea name="message" rows="10" cols="80"
+              placeholder="Paste your news text here...">{{ text or '' }}</textarea>
+
         <br><br>
         <button type="submit">Predict</button>
     </form>
